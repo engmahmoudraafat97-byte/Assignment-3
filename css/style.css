@@ -1,0 +1,804 @@
+*{
+  box-sizing: border-box;
+  /* outline: 1px solid red; */
+  margin: 0;
+  padding: 0;
+}
+/* start navbar */
+
+.navbar{
+  position: fixed;
+  width: 100%;
+  padding: 16px 0 ;
+  background-color: #F5F3FF;
+}
+
+.navbarContnair{
+  margin: auto;
+  width: 1232px;
+  display: flex;
+  
+}
+.navbarHead{
+  width: 50%;
+  display: flex;
+  align-items: center;
+  
+}
+.navbarHead h1{
+  color: black;
+  font-size: 24px;
+  margin-left: 10px;
+  line-height: 32px; 
+
+}
+.navbarHead img{
+ 
+  border-radius: 10px;
+  width: 40px;
+  height: 40px;
+  padding: 10px;
+  background-color: #8E51FF;
+}
+  .navbarMenu{
+  width: 50%;
+  
+
+  }
+  .navbarMenu a{
+      text-decoration: dashed;
+    color: #7F22FE;
+    font-size: 18px;
+    font-weight: 500;
+  }
+
+
+  .navbarMenu ul{
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    height: 100%;
+  }
+/* end navbar */
+/* start main content  */
+ .section{
+  padding: 80px 0;
+}
+.contnaircustom{
+  margin: auto;
+  width: 1232px;
+  display: flex;
+  flex-wrap: wrap;
+  
+}
+/* start section 1 */
+.section1{
+  padding-top: 96px;
+  padding-bottom: 160px;
+}
+.section1Img{
+  width: 48%;
+  padding: 20px;
+  border: 2px solid #9ca3af4d;
+  border-radius: 10px;
+}
+.section1Img img{
+  width: 100%;
+  border-radius: 10px;
+}
+.section1Content{
+  
+  width: 50%;
+padding-left:  64px;
+  
+}
+.section1ContentHead{
+  margin-bottom: 16px;
+}
+.headstyle{
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  background-color: #A684FF;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  margin-right: 12px;
+  
+}
+.section1Content h2{
+  color: black;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+
+.section1Content p{
+  color: black;
+  font-size: 20px;          
+  line-height: 1.625;
+    
+
+}
+.section1ContentPrice{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 30px 0;
+
+}
+.section1ContentPriceSpan1{
+  color: black;
+  font-size: 36px;
+  font-weight: 700;
+  margin-right: 16px;
+}
+.section1ContentPriceSpan2{
+  color: #6B7280;
+  font-size: 24px;
+  text-decoration: line-through;
+  margin-right: 16px;
+}
+.section1ContentPriceSpan3{
+  color: hsl(0, 86%, 51%);
+  background-color: #FFE2E2;
+  border-radius: 100px;
+  padding: 4px 12px;
+  font-size: 14px;
+  font-weight: 800;
+}
+.section1ContentButton1{
+  width: 100%;
+  color: white;
+  background-color: #8E51FF;
+  border: none;
+  padding: 16px 32px;
+  margin-top: 30px;
+  border-radius: 100px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 16px;
+    transition: all 0.3s ease ;
+
+}
+.section1ContentButton2{  
+  width: 100%;
+  color:  black;
+  background-color: transparent;
+  border: 2px solid #9ca3af4d;
+  padding: 16px 32px;
+  border-radius: 100px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease ;
+}
+.section1ContentButton1:hover{
+  scale: 1.05;
+}
+.section1ContentButton2:hover{
+  scale: 1.05;
+}
+
+/* section 2 */
+.section2{
+  padding: 80px 0;
+  background-color: #F7F5FF;
+}
+
+.section2Head{
+  width: 100% ;
+  margin-bottom: 40px;
+  text-align: center;
+ 
+}
+.section2Head h2{
+  color: black;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.section2Head p{
+  color: #6B7280;
+  font-size: 20px;
+  line-height: 1.625;
+}
+.section2ContentList{
+  background-color: white;
+  width: 100% ;
+  padding: 32px;
+}
+.section2ContentList table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.section2ContentList table thead tr th{
+  padding: 24px 16px;
+  border-bottom: 2px solid #9ca3af4d;
+
+}
+.section2ContentList table thead tr th h3{
+  color: black;
+  font-size: 18px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 8px;
+}
+.section2ContentList table thead tr th p{
+  color: #6B7280;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+.section2ContentList table thead tr th:first-child h3{
+ 
+  text-align: left;
+
+}
+.section2ContentList table thead tr th:nth-child(2) h3 ,
+.section2ContentList table thead tr th:nth-child(2) p{
+  
+  color: #7008E7;
+ 
+}
+.section2ContentList table thead tr th:nth-child(2) {
+border-top-right-radius: 20px;
+  border-top-left-radius: 20px;
+  background-color: #EDE9FE;
+ 
+}
+
+.section2ContentList table tbody tr td{
+  width: 20%;
+  padding: 16px;
+  text-align: center;
+  
+}
+.section2ContentList table tbody tr { 
+
+border-bottom: 1px solid #9ca3af4d;
+}
+.section2ContentList table tbody tr:last-child { 
+
+border-bottom: none;
+}
+.section2ContentList table tbody tr td:first-child{
+  text-align: left;
+}
+.section2ContentList table  tr td:nth-child(2){
+  background-color: #EDE9FE;
+  color: white;
+
+  font-weight: 800;
+  
+}
+.section2ContentList table  tr td:nth-child(2){
+  background-color: #EDE9FE;
+  color: white;
+
+  font-weight: 800;
+  
+}
+.section2ContentList table  tr:last-child td:nth-child(2){
+  background-color: #EDE9FE;
+  color: white;
+border-bottom-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+  font-weight: 800;
+  
+}
+.culom2{
+  color: white;
+  font-weight: 800;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background-color: #8E51FF;
+}
+.culom2price{
+  color: #7008E7;
+  font-size: 24px;
+  font-weight: 800;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+.culom2Rating{
+  color: #7008E7;
+  font-size: 18px;
+  font-weight: 800;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+.rowObstacle :nth-child(n+2){
+  color: tomato;
+ font-weight: 400;
+
+}
+/* select td 3 and 5  */
+
+.rowWeather td:nth-child(3n)
+,.rowWeather td:nth-child(5n){
+  color: tomato;
+ font-weight: 400;
+
+}
+.rowPrice :nth-child(n+2){
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+  
+
+}
+.rowRating {
+
+
+  color: black;
+  font-weight: 400;
+  border: none;
+}
+
+/* section 2card win  */
+.section2Footer{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.section2CardWin{
+
+  width: 412px;
+  background-color: white;
+  padding:16px 32px ;
+  border-radius: 15px;
+  margin-top: 48px;
+  display: flex;
+}
+.section2CardWinIcon{
+  width: 20%;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.section2CardWinText{
+  width: 80%;
+}
+.section2CardWinText h3{
+  color: #00A63E;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.6;
+} 
+.section2CardWinText p{
+  color: #00A63E;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* section 3 scroll cards  */
+.section3{
+  padding: 80px 0;
+  background-color: white;
+}
+.section3Height{
+  width: 100%;
+  display: flex;
+ flex-direction: column;
+  align-items: flex-start;
+  
+  
+}
+.section3Head{
+  width: 100% ;
+  margin-bottom: 40px;
+  text-align: center;
+ 
+}
+.section3Head h2{
+  color: black;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 16px;
+} 
+.section3Head p{
+  color: #333333;
+  font-size: 20px;
+  line-height: 28px;
+}
+.section3Content{
+  width: 100%;
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+}
+.section3ContentMainCardLeft{
+  width: 342px;
+  padding: 32px ;
+  
+}
+.cardLeft{
+  border-radius: 20px;
+  border: 1px solid #9ca3af4d;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 370px;
+  padding: 32px ;
+  position: sticky;
+  top: 72px;
+}
+.cardLeft h3{
+  text-align: center;
+  color: black;
+  font-size: 60px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+.cardLeft span{
+  text-align: center;
+  margin-bottom: 8px;
+}
+.cardLeft p{
+  text-align: center;
+  color: #333333;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.cardLeftRate{
+  width: 100%;
+  font-size: 18px;
+  font-weight: 800;
+  padding: 5px ;
+  border-radius: 20px;
+  display: flex;
+align-items: center;
+justify-content: space-between;
+}
+.cardLeftRate h4{
+font-size: 14px;
+}
+.cardLeftLoadnig{
+  background-color: #E5E7EB;
+  margin-left: 10px;
+  width: 70%; 
+  border-radius: 20px;
+  height: 12px;
+}
+.cardLeftLoadnigInner{
+  text-align: left;
+  height: 100%;
+  border-radius: 20px;
+  background-color: #F0B100;
+}
+
+
+.cardLeftFooter{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cardLeftFooterText{
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid #9ca3af4d;
+  width: 50%;
+  text-align: center;
+  color: #333333;
+  font-size: 14px;
+  font-weight: 600;
+}
+.cardLeftFooterText h4{
+  color:  black;
+  font-weight: 800;
+  font-size: 24px;
+  text-decoration: none;
+}
+.cardLeftFooterText p{
+  color: #333333;
+  font-size: 14px;
+  font-weight: 600;
+}
+.section3ContentMainCardRight{
+  width: 802px;
+  padding: 32px ;
+}
+.cardRight{
+  border-radius: 20px;
+  border: 1px solid #9ca3af4d;
+  display: flex;
+  flex-wrap: wrap;
+  width: 805px;
+  padding: 32px ;
+  margin-bottom: 24px;
+}
+.cardRightHead{
+  width: 100%;
+  display: flex;
+  
+}
+.cardRightImg{
+  width: 52px;
+  margin-right: 16px;
+   border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cardRightImg img{
+  width: 100%;
+  border: 2px solid #5D0ECC;
+
+  border-radius: 50%;
+}
+.cardRightName{
+  color: black;
+  
+}
+.cardRightName h3{
+  color: black;
+  font-size: 18px; ;
+  font-weight: 600;
+  line-height: 28px;
+}
+.cardRightName p{
+  color: #333333;
+  font-size: 16px;
+  line-height:24px;
+  font-weight: 600;
+}
+.cardRightName h4{
+  color: #333333;
+  font-size: 14px;
+  font-weight: 400;
+}
+.cardRightDate{
+  margin-left: auto;
+  text-align: right;
+}
+.cardRightDate h3{
+  color: #5D0ECC;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 15px;
+  background-color: #EDE9FE;
+}
+.cardRightDate p{
+  color: #333333;
+  font-size: 14px;
+  font-weight: 400;
+}
+.cardRightFooter{
+  width: 100%;
+  display: flex;
+  font-size: 18px;
+  font-weight: 400;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 32px;
+}
+.cardRightBtn {
+  margin-top: 32px;
+  padding: 16px 32px;
+
+  text-align: center; 
+}
+.cardRightBtn button{
+  color: white;
+  background-color: #8E51FF;
+  border: none;
+  padding: 16px 32px;
+  border-radius: 100px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.1s ease ;
+}
+.cardRightBtn button:hover {
+  background-color: transparent;
+  border: 2px solid #8E51FF;
+     
+}
+.cardRightBtn button:hover  .cardRightBtnSpan {
+       background-color: #8E51FF; 
+
+}
+
+
+/* start section 4  */
+.section4{
+  padding: 80px 0;
+  background-color: #F7F5FF;
+} 
+.section4Head{
+  width: 100% ;
+  margin-bottom: 64px;
+  text-align: center;
+}
+
+.section4Head h2{
+  color: black;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.section4Head h2 span{
+  color: #8E51FF;
+}
+.section4Head p{
+  color: #333333;
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.section4Content{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.section4Card{
+  width: 280px;
+  background-color: white;
+  padding: 32px;
+  border-radius: 20px;
+}
+.section4CardImag{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.section4CardImag img{
+  width: 100%;
+  border-radius: 20px;
+}
+.section4CardContent{
+  color: black;
+ 
+  margin-top: 16px;
+}
+.section4CardContent h3{
+  color: black;
+  font-size: 20 ;
+  font-weight: 800;
+  line-height: 28px;
+  margin-bottom: 8px ;
+}
+.section4CardContent p{
+  color: #333333;
+  font-size: 16px;
+  line-height: 28px;
+  font-weight: 400;
+}
+.section4CardFooter{
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.section4CardFooter h3{
+  color: #8E51FF;
+  font-size: 24px;
+  font-weight: 600;
+}
+.section4CardFooter button{
+  color: white;
+  background-color: #8E51FF;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 100px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.1s ease ;
+}
+.section4Footer{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.section4Footer button{
+  margin-top: 48px;
+  background-color: white;
+  color: #8E51FF;
+  border: 2px solid #8E51FF;
+  padding: 16px 32px;
+  border-radius: 100px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.1s ease ;
+  
+}
+.section4Footer button:hover{
+    background-color: #8E51FF;
+    color: white;
+  
+  
+}
+
+/* start footer */
+.footer{
+  background-color: #101828;
+  color: white;
+  padding: 64px 0 32px 0;
+}
+.footerContent{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 48px;
+
+}
+.footerContentList{
+  width: 284px ;
+}
+.footerContentListHead{
+  display: flex;
+  align-items: center ;
+  margin-bottom: 12px ;
+}
+.footerContentListHead img{
+  width: 40px;
+  background-color: #8E51FF;
+  padding: 10px;
+  border-radius: 8px;
+margin-right: 15px;
+}
+.footerContentListHead h3{
+    color: white;
+  font-size: 24px;
+  
+    padding: 10px;
+  margin: 0;
+}
+
+.footerContentListContent{
+  color: #6B7280;
+  padding-right: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+
+.footerContentList h3{
+  color: white;
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 24px;
+}
+.footerContentList ul{
+  list-style: none;
+}
+.footerContentList ul li{
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+.footerContentList ul li a{
+  color: #ccc;
+  text-decoration: none;
+}
+.footerContentList ul li a:hover{
+  color: white;
+}
+.footerContentListFooter{
+  color: #6B7280;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  display: flex;
+}
+.footerContentListFooter img{
+  width: 40px;
+  padding: 10px;
+  background-color: #1E2939;
+  border-radius: 8px;
+  margin-right: 15px;
+}
